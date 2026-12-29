@@ -1,11 +1,27 @@
 {
-	"$schema": "https://raw.githubusercontent.com/atampy25/simple-mod-framework/main/Mod%20Manager/src/lib/manifest-schema.json",
 	"id": "Jojje.OutfitHelper",
 	"name": "Outfit Helper",
 	"description": "This is a helper mod which patches an outfit entity to the Dubai brick, positioned in the stairway shortcut. Intended for mod authors to be used in conjunction with the modding SDK editor to tweak material values, attacher positions, etc. in-game.",
 	"authors": ["Jojje"],
-	"frameworkVersion": "2.33.23",
 	"version": "1.0.0",
-	"contentFolders": ["editme"],
-	"updateCheck": "https://github.com/JojjeE/outfithelper/releases/latest/download/updates.json"
+	"frameworkVersion": "3.0.10",
+	"url": "https://github.com/JojjeE/outfithelper",
+	"conditions": { "supportedGames": ["h3"] },
+	"data": { "contentFolders": ["content"] },
+	"options": [
+		{
+			"id": "oh-factory",
+			"name": "Factory",
+			"type": "string",
+			"defaultValue": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_signaturesuit_gloves_heroa_v0.entitytemplate].pc_entitytemplate",
+			"description": "The assembly path or hash of your custom outfit's factory"
+		},
+		{
+			"id": "oh-blueprint",
+			"name": "Blueprint",
+			"type": "string",
+			"defaultValue": "[assembly:/_pro/characters/templates/hero/agent47/agent47_outfits.template?/outfit_agent47_signaturesuit_gloves_heroa_v0.entitytemplate].pc_entityblueprint",
+			"description": "The assembly path or hash of your custom outfit's blueprint"
+		}
+	]
 }
