@@ -3,11 +3,15 @@
 	"name": "Outfit Helper",
 	"description": "This is a helper mod which patches an outfit entity to the Dubai brick, positioned in the stairway shortcut. Intended for mod authors to be used in conjunction with the modding SDK editor to tweak material values, attacher positions, etc. in-game. Use the mod options to supply your own paths/hashes.",
 	"authors": ["Jojje"],
-	"version": "1.0.0",
+	"version": "2.0.0",
 	"frameworkVersion": "3.0.10",
 	"url": "https://github.com/JojjeE/outfithelper",
-	"conditions": { "supportedGames": ["h3"] },
-	"data": { "contentFolders": ["content"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
+	"data": {
+		"contentFolders": ["content"]
+	},
 	"options": [
 		{
 			"id": "oh-factory",
